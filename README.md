@@ -2,7 +2,8 @@
 
 Dự án môn **Nhập môn ngành Cơ điện tử** — thiết kế, chế tạo và lập trình **Mini Sumo Robot 4 bánh** tự hành sử dụng Arduino Uno R3. Xe tối ưu theo lối đánh ép lực với 4 động cơ giảm tốc GA25, sử dụng 2 mạch cầu H BTS7960 (IBT-2) chịu dòng cao, tổng chi phí thực tế **997.000 VNĐ**[cite: 2].
 
-![Ảnh tổng thể robot](media/robot_front.jpg)
+![Ảnh tổng thể robot](media/robot_front.jpg)<img width="1020" height="1020" alt="image" src="https://github.com/user-attachments/assets/ee7fad43-3cfe-44ab-911d-364f93bcfea1" />
+
 
 ## 1. Mục tiêu & Ràng buộc thiết kế
 - **Kích thước:** Tối đa `200mm × 200mm × 200mm` (dung sai `±10mm`).
