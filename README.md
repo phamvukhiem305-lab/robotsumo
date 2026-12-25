@@ -123,9 +123,7 @@ Chương trình chạy không chặn (`non-blocking`) bằng `millis()` trong ph
 ## Demo thực tế
 - **Clip test né vạch & đẩy mục tiêu:** *(Kéo thả video .mp4 vào đây, hoặc dán link YouTube theo Cách 2)*
 - 
-
-https://github.com/user-attachments/assets/d812c583-b68d-4dd7-acec-565e147a9fa3
-
+https://github.com/user-attachments/assets/01ee3c34-bfa9-4aab-8c44-23db7f4e0b97
 
 
 
