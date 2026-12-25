@@ -120,6 +120,18 @@ Chương trình chạy không chặn (`non-blocking`) bằng `millis()` trong ph
 | 6 | Phạm Vũ Khiêm | Lập trình, đấu dây |
 | 7 | Nguyễn Hoàng Minh | Lập trình, đấu dây |
 | 8 | Vũ Trung Nghĩa | Phụ làm bản ghi, mua linh kiện |[cite: 2]
+## Demo thực tế
+- **Clip test né vạch & đẩy mục tiêu:** *(Kéo thả video .mp4 vào đây, hoặc dán link YouTube theo Cách 2)*
+- 
+
+https://github.com/user-attachments/assets/d812c583-b68d-4dd7-acec-565e147a9fa3
+
+
+
+
+
+
+
 
 ## 8. Hướng dẫn nạp code
 1. Tải repository này về máy.
