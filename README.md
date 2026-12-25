@@ -1,3 +1,11 @@
+
+
+https://github.com/user-attachments/assets/23d9ec90-ed4e-496e-a7f0-5b2df9b4ccda
+
+
+
+https://github.com/user-attachments/assets/5b0e324b-98e6-441e-aa61-a7057ff3d026
+
 # Mini Sumo Robot – Nhóm 3 (V3)
 
 Dự án môn **Nhập môn ngành Cơ điện tử** — thiết kế, chế tạo và lập trình **Mini Sumo Robot 4 bánh** tự hành sử dụng Arduino Uno R3. Xe tối ưu theo lối đánh ép lực với 4 động cơ giảm tốc GA25, sử dụng 2 mạch cầu H BTS7960 (IBT-2) chịu dòng cao, tổng chi phí thực tế **997.000 VNĐ**[cite: 2].
@@ -123,7 +131,12 @@ Chương trình chạy không chặn (`non-blocking`) bằng `millis()` trong ph
 ## Demo thực tế
 - **Clip test né vạch & đẩy mục tiêu:** *(Kéo thả video .mp4 vào đây, hoặc dán link YouTube theo Cách 2)*
 - 
-https://github.com/user-attachments/assets/01ee3c34-bfa9-4aab-8c44-23db7f4e0b97
+
+
+https://github.com/user-attachments/assets/7a7160b7-6a8c-4b53-9eea-28eb7f83a572
+
+
+
 
 
 
